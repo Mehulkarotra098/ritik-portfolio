@@ -1,0 +1,24 @@
+# Ritik Dhedia — Data with Ritik
+
+> Data and Cloud Engineering professional in Mumbai, India, with 4.6+ years of IT experience (Data Engineer at Tata Consultancy Services, Feb 2022 – Oct 2026). Python, SQL, AWS Glue, S3, EC2, IAM, CloudWatch, ETL/ELT, data validation and reconciliation; hands-on Snowflake, dbt and Apache Airflow.
+
+## Pages
+- [Home](https://datawithritik.vercel.app/): profile, experience, stack, projects, certifications, research, contact
+- [Projects](https://datawithritik.vercel.app/projects): all projects with charts from their own data
+- [Retail Superstore EDA](https://datawithritik.vercel.app/projects/retail-superstore-eda): 9,994 orders; discounts above 40% had a −77.4% margin
+- [Patient survival prediction](https://datawithritik.vercel.app/projects/patient-survival-prediction): logistic regression, 71.0% accuracy and 90.3% survivor recall on 4,620 test patients
+- [Facial expression recognition](https://datawithritik.vercel.app/projects/facial-expression-recognition): Keras CNN, 64.3% validation accuracy across 7 emotions after 15 epochs
+- [AWS batch data processing pipeline](https://datawithritik.vercel.app/projects/aws-batch-pipeline)
+- [Modern data pipeline (Snowflake, dbt, Airflow)](https://datawithritik.vercel.app/projects/modern-data-pipeline)
+- [TensorFlow house prices](https://datawithritik.vercel.app/projects/house-price-prediction)
+- [Wine quality analysis](https://datawithritik.vercel.app/projects/wine-quality-analysis)
+- [Writing](https://datawithritik.vercel.app/blog)
+
+## Credentials
+Databricks Certified Data Engineer Associate; AWS Certified Solutions Architect – Associate (SAA-C03); Google Cloud Associate Cloud Engineer; Microsoft Azure Data Fundamentals (DP-900); AWS Certified AI Practitioner (AIF-C01).
+
+## Research
+"Smart Agri-Farming on Satellite Imageries using Machine Learning", 2021 6th International Conference on Communication and Electronics Systems (ICCES), IEEE, July 2021. First author.
+
+## Contact
+work.ritikd.dataeng@gmail.com · https://www.linkedin.com/in/ritikd/ · https://github.com/RitikD
